@@ -14,7 +14,6 @@ public class Main {
         if (root == null) {
             return new Node(value);
         }
-
         if (value < root.data) {
             root.left = insert(root.left, value);
         } 
